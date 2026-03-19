@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 12pt;
+      color: #000;
+      padding: 72px 80px;
+      width: 794px;
+      line-height: 1.6;
+    }
+    .header { margin-bottom: 24px; }
+    .date   { margin-bottom: 24px; }
+    .recipient { margin-bottom: 24px; }
+    .salutation { margin-bottom: 16px; }
+    .paragraph  { margin-bottom: 16px; }
+    .bullets    { margin-bottom: 16px; padding-left: 0; }
+    .bullets p {
+      margin: 0;
+      padding: 0;
+      line-height: 1.4;
+      margin-bottom: 4px;  /* 条目之间留一点点间距 */
+    }
+    .signature  { margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    Xin Zhou<br/>
+    8819 Palo Verde Road<br/>
+    Irvine, California, 92617<br/>
+    xin.zhou.dev@gmail.com
+  </div>
+  <div class="date">{{DATE}}</div>
+  <div class="recipient">
+    {{COMPANY_NAME}}<br/>
+    {{COMPANY_ADDRESS}}
+  </div>
+  <div class="salutation">Dear {{RECRUITER_NAME}},</div>
+  <div class="paragraph">{{OPENING_PARAGRAPH}}</div>
+  <div class="paragraph">{{BACKGROUND_PARAGRAPH}}</div>
+  <div class="paragraph">
+    The listed requirements closely match my background and skills.
+    A few I would highlight that I will contribute to {{SHORT_COMPANY_NAME}}'s team are:
+  </div>
+  <div class="bullets">{{BULLET_POINTS}}</div>
+  <div class="paragraph">{{CLOSING_PARAGRAPH}}</div>
+  <div class="paragraph">
+    I can be reached at +1 (949)738-7740. Thank you for your time and consideration.
+  </div>
+  <div class="signature">
+    Sincerely,<br/>
+    Xin Zhou<br/>
+    Phone: +1 (949)738-7740<br/>
+    Email: xin.zhou.dev@gmail.com
+  </div>
+</body>
+</html>

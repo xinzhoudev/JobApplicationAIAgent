@@ -1,0 +1,39 @@
+https://www.baidu.com/nSoftware Engineering Intern
+San Francisco, CaliforniaEngineering /On-Site
+APPLY FOR THIS JOB
+Most of Ivo’s engineers started their careers as interns themselves. As such, we have strong opinions on what makes a great internship program. At Ivo, our interns:
+Ship working code to production on a daily basis
+Fix real bugs and ship real features, constantly
+Are fully integrated into the engineering team; not silo’d in a corner
+Work side-by-side with world-class engineers
+Testimonials:
+“Very agentic work environment with lots of autonomy” - one of our interns
+“This internship takes all your salary back through its poker events” - another one of our interns, who’s bad at poker
+“Product-mogging Harvey with 6 engineers” - intern who can’t count, but is directionally correct
+Mission
+We’re building an AI-native platform to automate legal drudgery. People love our software - despite high competition, we have the highest trial win rate on the market (85%). We’re genuinely improving people’s lives, and we’re only just getting started.
+Role
+Engineers at Ivo design, create and deploy generative AI products. You’ll work across the stack on:
+• Developing full stack generative AI functionality
+• Shipping high performance UI code and backend systems that process and analyze millions of contracts reliably
+• Designing pipelines that orchestrate LLMs, data extraction, and clustering algorithms at scale
+• Collaborating with designers, lawyers and other engineers to re-imagine how lawyers work in the AI age 
+Ivo might be a good fit for you if you:
+You love writing code, but you love having impact more: We're a team of engineers at heart, but our #1 goal is building the best possible product. That means making pragmatic choices and looking for 80/20 solutions.
+Would describe yourself as being relentlessly resourceful.
+You have a strong internal sense of urgency. You have a bias towards doing things *today*, rather than tomorrow.
+Experience working in a startup environment is preferred but not required.
+Are excited about the adventure of building a company!
+ Your Qualifications
+Pursuing bachelors or masters in software engineering/computer science/math.
+Bonus if you have experience with Applied AI
+Strong ability to learn new technologies and be productive in unfamiliar domains
+Bonus points: Previously founded a startup
+Tech stack:
+React / Redux Toolkit / Next.js / Node.js / OpenAI / Pytorch / Firebase / Azure
+Compensation:
+$10,000/month and a one time $5000 housing bonus
+Application Materials
+Please include unofficial transcripts from any colleges or universities you've attended. We use these only to confirm you're pursuing a degree in a relevant field - nothing more.
+Ivo is an equal opportunity employer. Transcripts are reviewed solely to verify the educational qualifications listed above.
+APPLY FOR THIS JOB

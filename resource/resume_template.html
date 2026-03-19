@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 11pt;
+    color: #000;
+    background: #fff;
+    padding: 36px 48px;
+    width: 794px;
+  }
+
+  .header { text-align: center; margin-bottom: 6px; }
+  .header h1 {
+    font-size: 20pt;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+  .header .contact {
+    font-family: "Times New Roman", sans-serif;
+    font-size: 9.5pt;
+    color: #000;
+  }
+  .header .contact a { color: #000; text-decoration: none; }
+
+  .section { margin-top: 10px; }
+  .section-title {
+    font-family: "Times New Roman", sans-serif;
+    font-size: 10.5pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 1px;
+    margin-bottom: 5px;
+  }
+
+  .entry { margin-bottom: 4px; }
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .entry-left { font-family: "Times New Roman", sans-serif; font-size: 10.5pt; }
+  .entry-org  { font-weight: bold; }
+  .entry-role { font-style: italic; font-size: 10pt; }
+  .entry-date {
+    font-family: "Times New Roman", sans-serif;
+    font-size: 10pt;
+    white-space: nowrap;
+    margin-left: 8px;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 12px;
+    margin-top: 2px;
+  }
+  ul li { font-size: 10.5pt; line-height: 1.45; margin-bottom: 1px; }
+  ul li::before { content: "• "; }
+
+  .plain-bullets { padding-left: 12px; }
+  .plain-bullets li { font-size: 10.5pt; line-height: 1.45; list-style: none; }
+  .plain-bullets li::before { content: "• "; }
+
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family: "Times New Roman", sans-serif;
+    font-size: 10.5pt;
+    margin-bottom: 2px;
+  }
+  .edu-school { font-weight: bold; }
+  .edu-degree { font-style: italic; }
+  .edu-date   { white-space: nowrap; margin-left: 8px; font-size: 10pt; }
+  .edu-course { font-size: 10pt; padding-left: 0; margin-top: 2px; color: #000; }
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER（固定）══ -->
+<div class="header">
+  <h1>Xin Zhou</h1>
+  <div class="contact">
+    Irvine, California, 92697 &bull; (949)738-7740 &bull;
+    xin.zhou.dev@gmail.com &bull;
+    <a href="https://www.linkedin.com/in/xin-zhou-dev">https://www.linkedin.com/in/xin-zhou-dev</a>
+  </div>
+</div>
+
+<!-- ══ EDUCATION（固定）══ -->
+<div class="section">
+  <div class="section-title">Education</div>
+
+  <div class="edu-row">
+    <div class="entry-left">
+      <span class="edu-school">University of California, Irvine</span>
+      &bull; <span class="edu-degree">Master of Software Engineering</span>
+    </div>
+    <div class="edu-date">Sep 2025 – Dec 2026</div>
+  </div>
+
+  <div class="edu-row">
+    <div class="entry-left">
+      <span class="edu-school">Shanghai University of Finance and Economics</span>
+      &bull; <span class="edu-degree">Bachelor of Computer Science</span>
+    </div>
+    <div class="edu-date">Sep 2014 – Jul 2018</div>
+  </div>
+
+  <div class="edu-course">
+    Relevant Coursework: {{RELEVANT_COURSEWORK}}
+  </div>
+</div>
+
+<!-- ══ PROFESSIONAL SUMMARY（GPT 生成）══ -->
+<div class="section">
+  <div class="section-title">Professional Summary</div>
+  <ul class="plain-bullets">
+    {{SUMMARY_BULLETS}}
+  </ul>
+</div>
+
+<!-- ══ SKILLS（GPT 生成）══ -->
+<div class="section">
+  <div class="section-title">Skills</div>
+  <ul class="plain-bullets">
+    {{SKILLS_BULLETS}}
+  </ul>
+</div>
+
+<!-- ══ WORK EXPERIENCE（GPT 生成）══ -->
+<div class="section">
+  <div class="section-title">Work Experience</div>
+  {{WORK_ENTRIES}}
+</div>
+
+<!-- ══ PROJECTS（GPT 生成）══ -->
+<div class="section">
+  <div class="section-title">Projects</div>
+  {{PROJECT_ENTRIES}}
+</div>
+
+</body>
+</html>

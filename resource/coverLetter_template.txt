@@ -1,0 +1,30 @@
+Xin Zhou
+8819 Palo Verde Road
+Irvine, California, 92617
+xin.zhou.dev@gmail.com
+ 
+{{DATE}}
+ 
+{{COMPANY_NAME}}
+{{COMPANY_ADDRESS}}
+ 
+Dear {{RECRUITER_NAME}},
+ 
+{{OPENING_PARAGRAPH}}
+ 
+{{BACKGROUND_PARAGRAPH}}
+ 
+The listed requirements closely match my background and skills. A few I would highlight that I will contribute to {{SHORT_COMPANY_NAME}}'s team are:
+{{BULLET_POINTS}}
+ 
+{{CLOSING_PARAGRAPH}}
+ 
+I can be reached at +1 (949)738-7740. Thank you for your time and consideration.
+ 
+ 
+ 
+ 
+Sincerely,
+Xin Zhou,
+Phone: +1 (949)738-7740
+Email: xin.zhou.dev@gmail.com

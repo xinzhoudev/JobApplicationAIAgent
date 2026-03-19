@@ -1,0 +1,58 @@
+https://www.baidu.com/nSoftware Intern
+Portal Location DisplayHercules, California, United StatesRequisition Post Information* : Posted Date2 days ago(3/17/2026 11:26 AM)
+Requisition ID 2026-38293 # of Openings 1 Job Locations US-CA-Hercules Category (Portal Searching) Internships
+Overview
+As a Software Developer Intern on Bio‑Rad’s Life Science Group (LSG) Cloud team, the candidate will spend their day building and refining an LLM-powered conversational interface that helps scientists interact with complex experimental data using natural language. They will collaborate closely with software engineers, AI specialists, and scientists to design intuitive user experiences, integrate agentic AI tools, and connect frontend components to cloud-based backend services. The intern will participate in agile ceremonies, contribute code in a modern CI/CD environment, and gain hands-on experience translating cutting-edge AI research into production-grade software that supports real-world scientific workflows.
+
+How You’ll Make An Impact: 
+
+Design, develop, and integrate a functional LLM-powered conversational interface within the LSG-Cloud portal to enable natural-language interaction with scientific data. 
+Build and refine agentic tools using the Model Context Protocol (MCP) to allow AI agents to securely communicate with BR.io and qPCR data services. 
+Implement responsive, user-friendly conversational UI components using React and the Bio-Rad Design System, including streaming message bubbles and tool-result attachments. 
+Collaborate across the full stack to support authentication, tool routing, and backend service integration using cloud-based identity and API architectures. 
+Partner with scientists and engineers to interpret and visualize complex data types such as qPCR results and electrophoresis gel images, ensuring solutions align with real laboratory workflows.
+What You Bring: 
+
+Education: Currently pursuing a Bachelor’s or Master’s degree at an accredited university in Computer Science, Bioinformatics, Software Engineering, or a related technical field.
+Hands-on experience with TypeScript and React for building modern, user-focused frontend applications. 
+Working knowledge of large language models (LLMs), including prompt engineering and agentic AI patterns. 
+Solid understanding of RESTful APIs and gateway-driven architectures; exposure to backend development using Python or Node.js preferred. 
+Familiarity with cloud platforms, particularly AWS, and identity or authentication providers such as Azure Active Directory or AWS Cognito is a plus. 
+Strong written and verbal communication skills with the ability to collaborate effectively in cross-functional, agile teams. 
+Analytical problem solver with curiosity and adaptability to quickly learn and apply AI solutions within complex scientific workflows, including data preparation, experimentation, and analysis.
+3.0 Minimum GPA.
+Rising Juniors, Seniors, and Masters Students.
+Be willing to make a full-time commitment of 40 hours a week for 9 weeks from June 15 to August 14, 2026.
+Location: This position must be based in Hercules, California and requires the employee to be located within commuting distance of the office.
+
+ 
+
+Total Rewards Package: At Bio-Rad, we’re empowered by our purpose and recognize that our employees are as well. That’s why we offer a competitive and comprehensive Total Rewards Program that provides value, quality, and inclusivity while satisfying the diverse needs of our evolving workforce. Bio-Rad's robust offerings serve to enrich the overall health, wealth, and wellbeing of our employees and their families through the various stages of an employee’s work and life cycle.
+
+ 
+
+Benefits: We’re proud to offer a variety of options, including competitive medical plans for you and your family, free HSA funds, a new fertility offering with stipend, group life and disability,  paid parental leave, 401k plus profit sharing, an employee stock purchase program, a new upgraded and streamlined mental health platform, extensive learning and development opportunities, education benefits, student debt relief program, pet insurance, wellness challenges and support, paid time off, Employee Resource Groups (ERG’s), and more! 
+
+ 
+
+Compensation: The hourly range for this position is $25 at the time of posting. Actual compensation will be provided in writing at the time of offer, if applicable, and is based on several factors we believe fairly and accurately impact compensation, including geographic location, experience, knowledge, skills, abilities, and other job permitted factors.
+
+Who We Are: For 70 years, Bio-Rad has focused on advancing the discovery process and transforming the fields of science and healthcare. As one of the top five life science companies, we are a global leader in developing, manufacturing, and marketing a broad range of high-quality research and clinical diagnostic products. We help people everywhere live longer, healthier lives. Bio-Rad offers a unique employee experience with collaborative teams that span the globe. Here, you are supported by leadership to build your career and are empowered to drive change that makes an impact you can see.  
+
+EEO Statement: Bio-Rad is an Equal Employment Opportunity/Affirmative Action employer, and we welcome candidates of all backgrounds. Veterans, people with physical or mental disabilities, and people of all race, color, sex, sexual orientation, gender identity, religion, national origin and citizenship status are encouraged to apply.
+
+ 
+
+Agency Non-Solicitation: Bio-Rad does not accept agency resumes, unless the agency has been authorized by a Bio-Rad Recruiting Representative. Please do not submit resumes unless authorized to do so. Bio-Rad will not pay for any fees related to unsolicited resumes.
+
+ 
+
+Fraud Alert: Bio-Rad has received reports of individuals posing as Bio-Rad recruiters to obtain information, including personal and financial, from applicants. Beware of these fake "recruiters" and job scams. Click here for more information on this scam and how to avoid it.
+
+#LI-JTS
+
+Apply
+Email to a friend
+Share on your newsfeed
+Connect With Us!
+Not ready to apply? Connect with us for general consideration.
